@@ -1,0 +1,8 @@
+{
+  "wc_voltage": 0.99946,
+  "avg_ir_drop": 0.00048003,
+  "wc_ir_drop": 0.00053909,
+  "node_count": 1988.0,
+  "runtime_s": 0.14,
+  "kcl_residual": 0.00012226438839517005
+}
